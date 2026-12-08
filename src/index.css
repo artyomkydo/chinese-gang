@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-background text-dark;
+  font-family: 'Inter', sans-serif;
+}
+
+.hanzi {
+  font-family: 'Noto Sans SC', sans-serif;
+}
